@@ -45,7 +45,7 @@ export const PRODUCTS: Product[] = [
       description:
         "오늘 처음 무언가를 시작하는 사람이나 주변 친구에게 링크 하나로 조용히 건넬 수 있도록 가벼운 웹 서비스로 공개해 운영하고 있습니다.",
       highlights: [
-        "공식 웹 (nado-oneul-cheoeum.everyeat93.workers.dev) 무료 공개 및 모바일·데스크톱 지원",
+        "공식 웹 (nado-oneul-cheoeum.collcostudio.workers.dev) 무료 공개 및 모바일·데스크톱 지원",
         "가입·댓글·비교를 덜어낸 차분하고 부담 없는 읽기 경험 설계",
         "Cloudflare Workers 기반 초경량·저지연 웹 서비스 운영",
       ],
@@ -60,7 +60,7 @@ export const PRODUCTS: Product[] = [
     appIcon: "/apps/icon-nado-oneul-cheoeum.png",
     accentColor: "#f59e0b",
     gradient: "from-orange-500/20 via-rose-500/10 to-transparent",
-    demoUrl: "https://nado-oneul-cheoeum.everyeat93.workers.dev",
+    demoUrl: "https://nado-oneul-cheoeum.collcostudio.workers.dev/",
   },
   {
     id: "dudung",
