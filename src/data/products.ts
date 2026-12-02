@@ -2,6 +2,67 @@ import { Product } from "@/types";
 
 export const PRODUCTS: Product[] = [
   {
+    id: "nado-oneul-cheoeum",
+    name: "나도 오늘 처음",
+    subName: "처음이라 망설여지는 날, 먼저 지나온 사람의 한마디",
+    shortDescription: "가입·닉네임 없이 내 상황 단어로 먼저 지나온 사람의 첫마디를 읽는 공감 웹",
+    featuredDescription: "처음이라 망설여지는 날, 가입 없이 먼저 지나온 사람의 따뜻한 한마디를 읽어보세요.",
+    featuredCtaLabel: "나도 오늘 처음 보기",
+    tagline: "가입·닉네임 없이 내 상황 단어로 먼저 다녀온 사람의 첫마디를 읽는 따뜻한 공감 웹",
+    category: "Web Service / Empathy & Comfort",
+    tags: ["Web Service", "Empathy & Comfort", "No Login", "Cloudflare Workers"],
+    status: "무료 웹 공개 (Live)",
+    statusBadgeVariant: "success",
+    releaseState: "live",
+    targetUser: "첫 출근, 첫 면접, 가게 오픈, 실수한 날 등 처음 앞에서 떨리는 마음을 다독이고 싶은 사람",
+    previewImage: "/previews/nado-oneul-cheoeum/preview.png",
+    previewImageAlt: "나도 오늘 처음 — 처음 시작하는 날, 크게 떨리는 순간, 무거운 날을 위한 공감 웹 소개 이미지",
+    summary:
+      "검색창에 정답은 넘쳐나지만 정작 필요한 건 ‘나도 그날 그렇게 떨렸어’라는 한마디일 때, 가입·댓글·비교 없이 내 상황 단어로 먼저 지나온 사람의 이야기를 읽고 3가지 따뜻한 응원을 나누는 웹 서비스",
+    problem: {
+      title: "정답은 넘쳐나지만 정작 필요한 ‘나도 그렇게 떨렸어’ 한마디가 없는 순간",
+      description:
+        "첫 출근, 첫 면접, 큰 시험 앞이나 실수한 날처럼 누구나 처음 앞에서 떨리는 순간에 검색을 해보면 거창한 조언과 비교만 가득해 오히려 마음이 더 무거워지기 쉽습니다.",
+      points: [
+        "거창한 해결책보다 ‘나도 그날 그렇게 떨렸어’라는 담백한 공감이 필요한 순간",
+        "마음이 떨리는 날 회원가입·닉네임 설정까지 거치기 부담스러운 진입 장벽",
+        "댓글과 비교가 쌓여 오히려 위축되기 쉬운 기존 커뮤니티 구조",
+      ],
+    },
+    solution: {
+      title: "가입 없는 바로 읽기 & 상황 단어 검색 & 댓글·비교 없는 3가지 응원",
+      description:
+        "가입이나 닉네임 없이 접속 즉시 읽을 수 있고, 첫 출근·면접·가게 오픈·실수한 날 등 내 상황 단어로 먼저 지나온 사람의 첫마디를 바로 찾아 3가지 따뜻한 응원으로 마음을 나눕니다.",
+      features: [
+        "가입·닉네임·로그인 없이 링크 접속 즉시 바로 읽기",
+        "‘처음 시작하는 날’, ‘크게 떨리는 순간’, ‘무거운 날’ 등 상황별 바로 찾기",
+        "첫 출근, 면접, 가게 오픈, 큰 시험 앞, 실수한 날·첫 실패 등 공감 이야기 큐레이션",
+        "댓글·비교 없이 마음을 전하는 3가지 따뜻한 응원 인터랙션",
+      ],
+    },
+    impact: {
+      title: "무설치·무로그인 무료 웹 공개 및 조용한 공감 공간 운영",
+      description:
+        "오늘 처음 무언가를 시작하는 사람이나 주변 친구에게 링크 하나로 조용히 건넬 수 있도록 가벼운 웹 서비스로 공개해 운영하고 있습니다.",
+      highlights: [
+        "공식 웹 (nado-oneul-cheoeum.everyeat93.workers.dev) 무료 공개 및 모바일·데스크톱 지원",
+        "가입·댓글·비교를 덜어낸 차분하고 부담 없는 읽기 경험 설계",
+        "Cloudflare Workers 기반 초경량·저지연 웹 서비스 운영",
+      ],
+    },
+    techStack: ["Cloudflare Workers", "TypeScript", "Responsive Web", "Zero-Login UX"],
+    metrics: [
+      { label: "서비스 형태", value: "무료 웹 공개" },
+      { label: "접근 방식", value: "가입·닉네임 없음" },
+      { label: "응원 방식", value: "댓글 없는 3가지 응원" },
+    ],
+    icon: "Heart",
+    appIcon: "/apps/icon-nado-oneul-cheoeum.png",
+    accentColor: "#f59e0b",
+    gradient: "from-orange-500/20 via-rose-500/10 to-transparent",
+    demoUrl: "https://nado-oneul-cheoeum.everyeat93.workers.dev",
+  },
+  {
     id: "dudung",
     name: "두둥",
     subName: "아홉 주 동안 머물다 간 작은 별의 이야기",

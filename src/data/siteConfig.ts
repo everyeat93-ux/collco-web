@@ -1,14 +1,19 @@
 export const SITE_URL = "https://collco-web.onrender.com";
 export const SITE_NAME = "콜코 (COLLCO)";
 export const CONTACT_EMAIL = "collcokorea@gmail.com";
-export const CATALOG_UPDATED_LABEL = "2026.11 기준";
+export const CATALOG_UPDATED_LABEL = "2026.12 기준";
 
 /**
  * 홈 화면 '대표 프로젝트' 첫 번째로 노출할 프로젝트 ID 및 슬라이드 목록.
  * src/data/products.ts 의 id 값으로 순서를 바꾸거나 추가할 수 있습니다.
  */
 export const FEATURED_PROJECT_ID = "jangnal-gaja";
-export const FEATURED_PROJECT_IDS = ["jangnal-gaja", "ditta", "cashbook"] as const;
+export const FEATURED_PROJECT_IDS = [
+  "jangnal-gaja",
+  "ditta",
+  "cashbook",
+  "nado-oneul-cheoeum",
+] as const;
 
 export const SOCIAL_LINKS = {
   instagram: "https://www.instagram.com/collco_korea/",
